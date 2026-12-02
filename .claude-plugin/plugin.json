@@ -1,0 +1,24 @@
+{
+  "name": "statxt",
+  "displayName": "Statxt",
+  "version": "0.1.0",
+  "description": "Text customers from Claude with your Statxt workspace: look up contacts and message history, run DNC and quiet-hours checks, draft campaigns, and send SMS/MMS only after you confirm.",
+  "author": {
+    "name": "Statxt",
+    "url": "https://www.statxt.com",
+    "email": "support@statxt.com"
+  },
+  "homepage": "https://www.statxt.com/mcp",
+  "privacyPolicyUrl": "https://www.statxt.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "statxt",
+    "sms",
+    "mms",
+    "business-messaging",
+    "contacts",
+    "campaigns",
+    "compliance"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

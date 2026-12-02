@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "statxt": {
+      "type": "http",
+      "url": "https://mcp.statxt.com/mcp"
+    }
+  }
+}

@@ -16,7 +16,7 @@ Do not open public GitHub issues for undisclosed vulnerabilities.
 
 - This repository contains **no secrets**, API keys, or bearer tokens.
 - MCP authentication uses OAuth 2.1 with PKCE; tokens are managed by Claude and the Statxt authorization server.
-- Do not commit Statxt integration keys (`intx_public_*`) or OAuth tokens into plugin files, skills, or prompts.
+- Do not commit Statxt integration keys or OAuth tokens into plugin files, skills, or prompts.
 
 ## Scope
 
